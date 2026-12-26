@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest>
+    <remote name="gitlab"
+        fetch="https://gitlab.com/" />
+    
+    <remote name="github-private"
+        fetch="git@github.com:" />
+  
+  <!-- Device Tree -->
+  <project
+      name="kays-playground/android_device_xiaomi_spes"
+      path="device/xiaomi/spes"
+      revision="PixelOS" />
+
+  <!-- Kernel -->
+  <project
+      name="Shaddowalker-26/android_kernel_xiaomi_spes"
+      path="kernel/xiaomi/spes"
+      revision="prebuilt" />
+
+  <!-- Vendor Blobs -->
+  <project
+      name="kays-playground/android_vendor_xiaomi_spes"
+      path="vendor/xiaomi/spes"
+      revision="sixteen-local" />
+
+    <!-- Hardware ximi -->
+  <project
+      name="Shaddowalker-26/android_hardware_xiaomi"
+      path="hardware/xiaomi"
+      revision="sixteen-qpr2" />
+
+    <!-- Ximi Parts -->
+  <project
+      name="Shaddowalker-26/packages_apps_XiaomiParts"
+      path="packages/apps/XiaomiParts"
+      revision="sixteen-local" />
+
+</manifest>
